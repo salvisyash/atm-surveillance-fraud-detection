@@ -1,1 +1,1 @@
-# atm-surveillance-fraud-detection
+This project focuses on building an intelligent ATM fraud detection system using Deep Learning and Computer Vision. By processing real-time camera capture videos, the system detects suspicious activities such as unusual movement patterns, unauthorized access attempts, multiple-person presence, face concealment, or other fraudulent behaviors. The goal is to improve ATM security through automated real-time monitoring and alert generation.
